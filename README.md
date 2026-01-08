@@ -17,7 +17,7 @@
 
 ## Download
 
-**[Download Latest Release](https://github.com/yourusername/GrabYT/releases/latest)** - Portable `.exe` (no installation required)
+**[Download Latest Release]([https://github.com/yourusername/GrabYT/releases/latest])** - Portable `.exe` (no installation required)
 
 ## Features
 
